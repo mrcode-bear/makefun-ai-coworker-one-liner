@@ -2,7 +2,8 @@
 
 Writes one funny line about working with an AI coworker to
 /output/entry.txt. The line is 103 characters, inside the
-bounty's 1-to-120-character gate.
+bounty's 1-to-120-character gate. Revised after a local
+check run: wording kept, comments clarified.
 """
 
 import os
